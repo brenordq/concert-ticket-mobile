@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Breanna Gonzalez - Ticket Hub</string>
+    <string name="txt_title">Breanna Gonzalez - Ticket Hub</string>
+    <string name="txt_tickets_hint">Enter number of tickets</string>
+    <string name="btn_calculate">Calculate Cost</string>
+    <string name="img_description">Concert Banner Image</string>
+
+    <string-array name="concert_events">
+        <item>Pop Music Festival</item>
+        <item>Jazz Music Festival</item>
+        <item>Country Music Festival</item>
+    </string-array>
+</resources>
